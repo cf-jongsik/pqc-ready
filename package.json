@@ -1,17 +1,21 @@
 {
 	"name": "pqc-ready",
-	"version": "0.0.0",
+	"version": "1.0.0",
+	"description": "Cloudflare Workers Post-Quantum Cryptography (PQC) & Chrome March 15, 2027 TLS Readiness Inspector",
+	"license": "MIT",
 	"private": true,
 	"scripts": {
-		"deploy": "wrangler deploy",
 		"dev": "wrangler dev",
-		"start": "wrangler dev",
+		"deploy": "wrangler deploy",
 		"test": "vitest",
+		"typecheck": "tsc --noEmit",
 		"cf-typegen": "wrangler types"
+	},
+	"dependencies": {
+		"@noble/post-quantum": "^0.7.1"
 	},
 	"devDependencies": {
 		"@cloudflare/vitest-plugin": "^1.4.3",
-		"@types/node": "^26.6.11",
 		"typescript": "^5.5.2",
 		"vitest": "~5.0.3",
 		"wrangler": "^4.171.1"
